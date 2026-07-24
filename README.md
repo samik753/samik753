@@ -13,10 +13,11 @@ Passionate BCA Cyber Security student building practical skills through hands-on
 
 ## 👩‍💻 About Me
 
-- 🌱 Currently learning Linux, Networking, Wireshark and Nmap
-- 🔐 Interested in Blue Team and SOC Operations
-- 💻 Building hands-on Cybersecurity Projects
-- 🎯 Looking for Cyber Security / SOC Analyst Internship opportunities
+- 🎓 BCA Cyber Security student at Thakur College of Engineering & Technology
+- 🛡️ Aspiring SOC Analyst with a strong interest in Blue Team operations
+- 🌱 Currently learning Linux, Networking, Wireshark, Nmap and Python
+- 💻 Building practical cybersecurity projects to strengthen my skills
+- 🎯 Actively looking for Cyber Security / SOC Analyst internship opportunities
 
 ---
 
