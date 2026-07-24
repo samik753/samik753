@@ -1,4 +1,7 @@
 # Hi 👋 I'm Samiksha Kadam
+Passionate BCA Cyber Security student building practical skills through hands-on projects and actively learning Blue Team security.
+
+
 
 ## 🛡️ Aspiring SOC Analyst
 
@@ -6,7 +9,7 @@
 
 📍 Mumbai, India
 
----
+
 
 ## 👩‍💻 About Me
 
