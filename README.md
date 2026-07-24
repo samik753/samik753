@@ -22,7 +22,7 @@ Passionate BCA Cyber Security student building practical skills through hands-on
 
 ## 🚀 Current Projects
 
-### 🔒 Password Strength Analyzer
+### 🔒 Password Strength Analyser
 
 - Password entropy calculation
 - Crack time estimation
@@ -45,18 +45,18 @@ Personal portfolio showcasing my projects, skills and learning journey.
 
 ## 💻 Currently Learning
 
-- Python
-- Linux
-- Networking
-- Wireshark
-- Nmap
-- Git & GitHub
+- 🐍 Python
+- 🐧 Linux
+- 🌐 Networking
+- 📡 Wireshark
+- 🔍 Nmap
+- 🌿 Git & GitHub
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 Current Learning Goals
 
-- Complete TryHackMe Pre Security
+- Complete TryHackMe Pre-Security
 - Build Wi-Fi Guardian
 - Learn SIEM basics
 - Get my first Cyber Security Internship
@@ -67,3 +67,7 @@ Personal portfolio showcasing my projects, skills and learning journey.
 
 - LinkedIn: https://www.linkedin.com/in/samiksha-kadam3/
 - GitHub: https://github.com/samik753
+
+
+---
+⭐ Thanks for visiting my GitHub profile!
