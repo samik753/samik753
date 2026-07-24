@@ -1,5 +1,3 @@
-                                                                                             ## Hi there 👋
-
 # Hi 👋 I'm Samiksha Kadam
 
 ## 🛡️ Aspiring SOC Analyst
